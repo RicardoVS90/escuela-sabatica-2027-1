@@ -1,0 +1,125 @@
+{
+ "formato": 1,
+ "trimestre": "I trimestre 2027",
+ "tema": "Grandes profecías apocalípticas",
+ "portada": "img/portada.jpg",
+ "lecciones": [
+  {
+   "id": "L01",
+   "num": 1,
+   "title": "LA INTERPRETACIÓN DE LAS PROFECÍAS APOCALÍPTICAS",
+   "para": "Para el 2 de enero de 2027",
+   "desde": "2026-12-26",
+   "hasta": "2027-01-01",
+   "cover": "img/l01.jpg"
+  },
+  {
+   "id": "L02",
+   "num": 2,
+   "title": "EL ABC DE LAS PROFECÍAS APOCALÍPTICAS (DAN. 2 Y 7)",
+   "para": "Para el 9 de enero de 2027",
+   "desde": "2027-01-02",
+   "hasta": "2027-01-08",
+   "cover": "img/l02.jpg"
+  },
+  {
+   "id": "L03",
+   "num": 3,
+   "title": "EL HIJO DEL HOMBRE Y EL JUICIO FINAL",
+   "para": "Para el 16 de enero de 2027",
+   "desde": "2027-01-09",
+   "hasta": "2027-01-15",
+   "cover": "img/l03.jpg"
+  },
+  {
+   "id": "L04",
+   "num": 4,
+   "title": "EL PRÍNCIPE DEL EJÉRCITO CELESTIAL (DAN. 8)",
+   "para": "Para el 23 de enero de 2027",
+   "desde": "2027-01-16",
+   "hasta": "2027-01-22",
+   "cover": "img/l04.jpg"
+  },
+  {
+   "id": "L05",
+   "num": 5,
+   "title": "LA VENIDA DEL MESÍAS (DAN. 9)",
+   "para": "Para el 30 de enero de 2027",
+   "desde": "2027-01-23",
+   "hasta": "2027-01-29",
+   "cover": "img/l05.jpg"
+  },
+  {
+   "id": "L06",
+   "num": 6,
+   "title": "EL DÍA ESCATOLÓGICO DE LA EXPIACIÓN",
+   "para": "Para el 6 de febrero de 2027",
+   "desde": "2027-01-30",
+   "hasta": "2027-02-05",
+   "cover": "img/l06.jpg"
+  },
+  {
+   "id": "L07",
+   "num": 7,
+   "title": "EL SERMÓN APOCALÍPTICO DE JESÚS (MAT. 24)",
+   "para": "Para el 13 de febrero de 2027",
+   "desde": "2027-02-06",
+   "hasta": "2027-02-12",
+   "cover": "img/l07.jpg"
+  },
+  {
+   "id": "L08",
+   "num": 8,
+   "title": "EL HIJO, LA IGLESIA Y EL DRAGÓN (APOC. 12)",
+   "para": "Para el 20 de febrero de 2027",
+   "desde": "2027-02-13",
+   "hasta": "2027-02-19",
+   "cover": "img/l08.jpg"
+  },
+  {
+   "id": "L09",
+   "num": 9,
+   "title": "LA BESTIA DEL MAR",
+   "para": "Para el 27 de febrero de 2027",
+   "desde": "2027-02-20",
+   "hasta": "2027-02-26",
+   "cover": "img/l09.jpg"
+  },
+  {
+   "id": "L10",
+   "num": 10,
+   "title": "LA BESTIA DE LA TIERRA",
+   "para": "Para el 6 de marzo de 2027",
+   "desde": "2027-02-27",
+   "hasta": "2027-03-05",
+   "cover": "img/l10.jpg"
+  },
+  {
+   "id": "L11",
+   "num": 11,
+   "title": "EL MENSAJE DE LOS TRES ÁNGELES (APOC. 14:1–12)",
+   "para": "Para el 13 de marzo de 2027",
+   "desde": "2027-03-06",
+   "hasta": "2027-03-12",
+   "cover": "img/l11.jpg"
+  },
+  {
+   "id": "L12",
+   "num": 12,
+   "title": "LA BENDITA ESPERANZA DE LA SEGUNDA VENIDA",
+   "para": "Para el 20 de marzo de 2027",
+   "desde": "2027-03-13",
+   "hasta": "2027-03-19",
+   "cover": "img/l12.jpg"
+  },
+  {
+   "id": "L13",
+   "num": 13,
+   "title": "PREPARACIÓN PARA SU REGRESO",
+   "para": "Para el 27 de marzo de 2027",
+   "desde": "2027-03-20",
+   "hasta": "2027-03-26",
+   "cover": "img/l13.jpg"
+  }
+ ]
+}
